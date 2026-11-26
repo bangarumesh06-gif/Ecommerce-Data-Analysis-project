@@ -1,0 +1,601 @@
+Order_ID,Customer_ID,Product_ID,Product_Name,Category,Order_Date,Quantity,Unit_Price,Discount_Pct,Total_Order_Value,Customer_Location,Order_Status
+ORD10001,CUST126,PROD105,Cotton Casual T-Shirt,Fashion,2026-01-02 16:25:39,3,599.0,20.0,1437.6,"Chennai, Tamil Nadu",Completed
+ORD10002,CUST186,PROD102,Smartwatch Fitness Band,Electronics,2026-01-03 22:24:55,1,2499.0,10.0,2249.1,"Chennai, Tamil Nadu",Completed
+ORD10003,CUST157,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-01-04 19:56:26,4,499.0,5.0,1896.2,"Mumbai, Maharashtra",Completed
+ORD10004,CUST144,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-01-05 01:41:58,5,1299.0,0.0,6495.0,"Delhi, NCR",Completed
+ORD10005,CUST110,PROD113,Data Analytics Handbook,Books & Stationery,2026-01-05 20:31:59,1,799.0,25.0,599.25,"Hyderabad, Telangana",Cancelled
+ORD10006,CUST110,PROD106,Slim Fit Denim Jeans,Fashion,2026-01-05 22:28:30,2,1399.0,10.0,2518.2,"Delhi, NCR",Cancelled
+ORD10007,CUST104,PROD105,Cotton Casual T-Shirt,Fashion,2026-01-05 23:52:12,1,599.0,5.0,569.05,"Pune, Maharashtra",Completed
+ORD10008,CUST173,PROD106,Slim Fit Denim Jeans,Fashion,2026-01-05 23:58:39,2,1399.0,,2238.4,"Ahmedabad, Gujarat",Completed
+ORD10009,CUST144,PROD101,Wireless Earbuds,Electronics,2026-01-06 15:18:18,2,1499.0,0.0,2998.0,"Bengaluru, Karnataka",Cancelled
+ORD10010,CUST154,PROD105,Cotton Casual T-Shirt,Fashion,2026-01-07 00:23:56,1,599.0,10.0,539.1,"Mumbai, Maharashtra",Cancelled
+ORD10011,CUST102,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-01-07 16:32:28,2,699.0,10.0,1258.2,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10012,CUST189,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-01-07 16:33:59,1,499.0,0.0,499.0,"Pune, Maharashtra",Completed
+ORD10013,CUST169,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-01-08 08:10:09,1,1299.0,25.0,974.25,"Pune, Maharashtra",Completed
+ORD10014,CUST114,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-01-09 08:09:17,2,399.0,15.0,678.3,"Hyderabad, Telangana",Cancelled
+ORD10015,CUST112,PROD102,Smartwatch Fitness Band,Electronics,2026-01-10 17:41:01,1,2499.0,10.0,2249.1,"Pune, Maharashtra",Returned
+ORD10016,CUST112,PROD101,Wireless Earbuds,Electronics,2026-01-11 00:46:43,2,1499.0,0.0,2998.0,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10017,CUST120,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-01-13 01:55:29,1,399.0,0.0,399.0,"Bengaluru, Karnataka",Cancelled
+ORD10018,CUST137,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-01-13 03:22:34,5,1299.0,5.0,6170.25,"Pune, Maharashtra",Completed
+ORD10019,CUST130,PROD113,Data Analytics Handbook,Books & Stationery,2026-01-13 14:20:22,1,799.0,15.0,679.15,"Nagpur, Maharashtra",Returned
+ORD10020,CUST119,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-01-13 18:36:01,2,949.0,0.0,1898.0,,Completed
+ORD10021,CUST145,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-01-14 10:37:38,2,699.0,10.0,1258.2,"Mumbai, Maharashtra",Cancelled
+ORD10022,CUST109,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-01-15 12:41:16,1,1299.0,15.0,1104.15,"Mumbai, Maharashtra",Completed
+ORD10023,CUST120,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-01-16 01:01:36,5,699.0,0.0,3495.0,"Mumbai, Maharashtra",Completed
+ORD10024,CUST125,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-01-17 12:58:03,2,849.0,10.0,1528.2,"Pune, Maharashtra",Completed
+ORD10025,CUST132,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-01-18 16:54:04,2,699.0,0.0,1398.0,"Hyderabad, Telangana",Returned
+ORD10026,CUST163,PROD106,Slim Fit Denim Jeans,Fashion,2026-01-18 20:42:22,3,1399.0,25.0,3147.75,"Nagpur, Maharashtra",Cancelled
+ORD10027,CUST113,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-01-18 23:21:42,5,849.0,5.0,4032.75,"Mumbai, Maharashtra",Cancelled
+ORD10028,CUST137,PROD108,Leather Sling Bag,Fashion,2026-01-19 10:38:38,4,1199.0,0.0,4796.0,"Delhi, NCR",Returned
+ORD10029,CUST143,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-01-20 02:42:52,2,399.0,5.0,758.1,"Hyderabad, Telangana",Completed
+ORD10030,CUST103,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-01-20 12:11:11,3,949.0,5.0,2704.65,"Chennai, Tamil Nadu",Completed
+ORD10031,CUST145,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-01-21 01:40:15,1,849.0,15.0,721.65,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10032,CUST111,PROD116,Resistance Bands Set,Sports & Fitness,2026-01-21 07:21:30,1,549.0,15.0,466.65,"Mumbai, Maharashtra",Completed
+ORD10033,CUST104,PROD113,Data Analytics Handbook,Books & Stationery,2026-01-21 08:37:08,2,799.0,10.0,1438.2,"Mumbai, Maharashtra",Completed
+ORD10034,CUST186,PROD101,Wireless Earbuds,Electronics,2026-01-21 09:14:25,1,1499.0,0.0,1499.0,"Delhi, NCR",Completed
+ORD10035,CUST189,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-01-22 12:12:33,2,1299.0,,2598.0,"Chennai, Tamil Nadu",Completed
+ORD10036,CUST166,PROD104,USB-C Fast Charger,Electronics,2026-01-22 15:34:08,1,899.0,0.0,899.0,"Pune, Maharashtra",Completed
+ORD10037,CUST120,PROD101,Wireless Earbuds,Electronics,2026-01-22 17:17:45,1,1499.0,10.0,1349.1,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10038,CUST107,PROD108,Leather Sling Bag,Fashion,2026-01-22 20:33:02,3,1199.0,20.0,2877.6,"Ahmedabad, Gujarat",Completed
+ORD10039,CUST152,PROD101,Wireless Earbuds,Electronics,2026-01-23 17:42:20,4,1499.0,5.0,5696.2,"Chennai, Tamil Nadu",Returned
+ORD10040,CUST131,PROD103,Mechanical Keyboard,Electronics,2026-01-23 20:46:33,1,3299.0,0.0,3299.0,"Nagpur, Maharashtra",Completed
+ORD10041,CUST108,PROD113,Data Analytics Handbook,Books & Stationery,2026-01-23 21:40:13,2,799.0,10.0,1438.2,"Hyderabad, Telangana",Returned
+ORD10042,CUST135,PROD104,USB-C Fast Charger,Electronics,2026-01-24 21:30:48,4,899.0,15.0,3056.6,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10043,CUST103,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-01-28 09:56:07,1,849.0,15.0,721.65,"Bengaluru, Karnataka",Completed
+ORD10044,CUST179,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-01-28 17:23:30,3,849.0,20.0,2037.6,"Delhi, NCR",Cancelled
+ORD10045,CUST117,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-01-29 08:22:44,1,849.0,0.0,849.0,"Pune, Maharashtra",Completed
+ORD10046,CUST150,PROD108,Leather Sling Bag,Fashion,2026-01-29 14:24:26,1,1199.0,0.0,1199.0,"Bengaluru, Karnataka",Completed
+ORD10047,CUST121,PROD106,Slim Fit Denim Jeans,Fashion,2026-01-29 23:29:28,5,1399.0,20.0,5596.0,"Delhi, NCR",Completed
+ORD10048,CUST137,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-01-30 03:51:46,1,399.0,10.0,359.1,"Pune, Maharashtra",Completed
+ORD10049,CUST139,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-01-30 16:08:57,2,1299.0,5.0,2468.1,"Hyderabad, Telangana",Completed
+ORD10050,CUST112,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-02-01 00:58:13,3,499.0,15.0,1272.45,"Bengaluru, Karnataka",Completed
+ORD10051,CUST189,PROD107,Running Sneakers,Fashion,2026-02-01 16:50:41,1,2199.0,15.0,1869.15,"Nagpur, Maharashtra",Completed
+ORD10052,CUST162,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-02-01 16:57:06,2,399.0,10.0,718.2,"Pune, Maharashtra",Completed
+ORD10053,CUST184,PROD108,Leather Sling Bag,Fashion,2026-02-01 20:04:24,5,1199.0,10.0,5395.5,"Mumbai, Maharashtra",Completed
+ORD10054,CUST177,PROD102,Smartwatch Fitness Band,Electronics,2026-02-02 10:28:27,1,2499.0,5.0,2374.05,"Delhi, NCR",Cancelled
+ORD10055,CUST144,PROD113,Data Analytics Handbook,Books & Stationery,2026-02-02 10:32:19,4,799.0,10.0,2876.4,"Mumbai, Maharashtra",Completed
+ORD10056,CUST181,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-02-03 10:14:04,2,1299.0,10.0,2338.2,"Delhi, NCR",Completed
+ORD10057,CUST106,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-02-04 19:06:30,2,399.0,15.0,678.3,"Hyderabad, Telangana",Cancelled
+ORD10058,CUST113,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-02-05 12:49:01,2,949.0,15.0,1613.3,"Pune, Maharashtra",Completed
+ORD10059,CUST103,PROD108,Leather Sling Bag,Fashion,2026-02-06 15:42:25,1,1199.0,15.0,1019.15,"Bengaluru, Karnataka",Completed
+ORD10060,CUST122,PROD103,Mechanical Keyboard,Electronics,2026-02-07 16:57:08,4,3299.0,0.0,13196.0,"Bengaluru, Karnataka",Completed
+ORD10061,CUST127,PROD107,Running Sneakers,Fashion,2026-02-08 03:20:02,4,2199.0,15.0,7476.6,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10062,CUST118,PROD103,Mechanical Keyboard,Electronics,2026-02-08 11:54:51,2,3299.0,15.0,5608.3,"Jaipur, Rajasthan",Completed
+ORD10063,CUST168,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-02-08 23:50:16,3,849.0,10.0,2292.3,"Chennai, Tamil Nadu",Cancelled
+ORD10064,CUST124,PROD107,Running Sneakers,Fashion,2026-02-09 02:54:38,2,2199.0,15.0,3738.3,"Delhi, NCR",Completed
+ORD10065,CUST119,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-02-09 15:04:09,2,399.0,15.0,678.3,"Delhi, NCR",Completed
+ORD10066,CUST139,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-02-10 01:43:02,2,949.0,5.0,1803.1,"Bengaluru, Karnataka",Completed
+ORD10067,CUST109,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-02-10 02:09:15,2,849.0,10.0,1528.2,"Jaipur, Rajasthan",Completed
+ORD10068,CUST165,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-02-10 16:31:09,2,499.0,0.0,998.0,"Delhi, NCR",Completed
+ORD10069,CUST105,PROD113,Data Analytics Handbook,Books & Stationery,2026-02-11 03:38:57,3,799.0,5.0,2277.15,"Hyderabad, Telangana",Completed
+ORD10070,CUST193,PROD102,Smartwatch Fitness Band,Electronics,2026-02-11 23:21:46,2,2499.0,10.0,4498.2,"Ahmedabad, Gujarat",Completed
+ORD10071,CUST161,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-02-12 16:39:45,1,1299.0,15.0,1104.15,"Mumbai, Maharashtra",Completed
+ORD10072,CUST113,PROD106,Slim Fit Denim Jeans,Fashion,2026-02-13 10:09:06,1,1399.0,0.0,1399.0,"Chennai, Tamil Nadu",Completed
+ORD10073,CUST101,PROD103,Mechanical Keyboard,Electronics,2026-02-13 17:59:58,1,3299.0,0.0,3299.0,"Pune, Maharashtra",Completed
+ORD10074,CUST166,PROD103,Mechanical Keyboard,Electronics,2026-02-13 20:54:35,2,3299.0,10.0,5938.2,"Mumbai, Maharashtra",Cancelled
+ORD10075,CUST154,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-02-14 11:14:30,2,849.0,0.0,1698.0,"Mumbai, Maharashtra",Completed
+ORD10076,CUST157,PROD116,Resistance Bands Set,Sports & Fitness,2026-02-14 15:27:13,2,549.0,0.0,1098.0,"Nagpur, Maharashtra",Completed
+ORD10077,CUST161,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-02-15 04:35:54,2,699.0,0.0,1398.0,"Chennai, Tamil Nadu",Completed
+ORD10078,CUST105,PROD107,Running Sneakers,Fashion,2026-02-16 05:02:15,2,2199.0,0.0,4398.0,"Delhi, NCR",Completed
+ORD10079,CUST124,PROD105,Cotton Casual T-Shirt,Fashion,2026-02-16 09:11:42,1,599.0,0.0,599.0,"Hyderabad, Telangana",Completed
+ORD10080,CUST108,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-02-16 19:52:16,2,499.0,5.0,948.1,"Bengaluru, Karnataka",Completed
+ORD10081,CUST173,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-02-17 10:05:16,3,1299.0,5.0,3702.15,"Jaipur, Rajasthan",Completed
+ORD10082,CUST146,PROD107,Running Sneakers,Fashion,2026-02-17 14:39:12,4,2199.0,20.0,7036.8,"Bengaluru, Karnataka",Cancelled
+ORD10083,CUST122,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-02-18 03:37:59,1,699.0,10.0,629.1,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10084,CUST104,PROD101,Wireless Earbuds,Electronics,2026-02-18 05:14:30,1,1499.0,15.0,1274.15,"Pune, Maharashtra",Completed
+ORD10085,CUST121,PROD107,Running Sneakers,Fashion,2026-02-18 17:11:43,1,2199.0,0.0,2199.0,"Hyderabad, Telangana",Cancelled
+ORD10086,CUST122,PROD106,Slim Fit Denim Jeans,Fashion,2026-02-18 17:17:36,1,1399.0,0.0,1399.0,"Hyderabad, Telangana",Returned
+ORD10087,CUST157,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-02-18 18:14:16,2,1299.0,15.0,2208.3,"Chhatrapati Sambhajinagar, Maharashtra",Cancelled
+ORD10088,CUST148,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-02-18 20:44:20,1,399.0,0.0,399.0,"Pune, Maharashtra",Completed
+ORD10089,CUST176,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-02-19 15:52:26,2,499.0,5.0,948.1,"Chennai, Tamil Nadu",Completed
+ORD10090,CUST133,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-02-20 07:10:48,2,699.0,10.0,1258.2,"Pune, Maharashtra",Completed
+ORD10091,CUST108,PROD101,Wireless Earbuds,Electronics,2026-02-20 07:25:22,1,1499.0,10.0,1349.1,"Delhi, NCR",Completed
+ORD10092,CUST155,PROD113,Data Analytics Handbook,Books & Stationery,2026-02-20 08:43:46,1,799.0,0.0,799.0,"Nagpur, Maharashtra",Completed
+ORD10093,CUST160,PROD104,USB-C Fast Charger,Electronics,2026-02-21 12:13:10,1,899.0,5.0,854.05,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10094,CUST141,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-02-21 12:26:15,1,699.0,10.0,629.1,"Mumbai, Maharashtra",Cancelled
+ORD10095,CUST161,PROD104,USB-C Fast Charger,Electronics,2026-02-21 16:41:17,1,899.0,0.0,899.0,"Delhi, NCR",Completed
+ORD10096,CUST135,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-02-22 11:49:14,3,1299.0,10.0,3507.3,"Chennai, Tamil Nadu",Cancelled
+ORD10097,CUST137,PROD103,Mechanical Keyboard,Electronics,2026-02-23 19:30:50,20,4948.5,15.0,84124.5,"Bengaluru, Karnataka",Completed
+ORD10098,CUST130,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-02-24 13:12:26,5,699.0,25.0,2621.25,"Nagpur, Maharashtra",Completed
+ORD10099,CUST102,PROD113,Data Analytics Handbook,Books & Stationery,2026-02-24 23:17:22,1,799.0,0.0,799.0,"Pune, Maharashtra",Completed
+ORD10100,CUST107,PROD102,Smartwatch Fitness Band,Electronics,2026-02-25 17:25:56,3,2499.0,15.0,6372.45,"Bengaluru, Karnataka",Completed
+ORD10101,CUST102,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-02-25 23:07:05,2,849.0,10.0,1528.2,"Delhi, NCR",Completed
+ORD10102,CUST147,PROD104,USB-C Fast Charger,Electronics,2026-02-26 00:20:33,3,899.0,5.0,2562.15,"Ahmedabad, Gujarat",Completed
+ORD10103,CUST121,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-02-27 01:51:06,3,849.0,0.0,2547.0,"Pune, Maharashtra",Returned
+ORD10104,CUST136,PROD106,Slim Fit Denim Jeans,Fashion,2026-02-27 11:18:30,2,1399.0,15.0,2378.3,"Chennai, Tamil Nadu",Completed
+ORD10105,CUST179,PROD102,Smartwatch Fitness Band,Electronics,2026-02-27 13:39:29,2,2499.0,0.0,4998.0,"Bengaluru, Karnataka",Completed
+ORD10106,CUST117,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-02-28 01:28:16,2,849.0,5.0,1613.1,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10107,CUST128,PROD108,Leather Sling Bag,Fashion,2026-02-28 06:16:38,2,1199.0,0.0,2398.0,"Pune, Maharashtra",Completed
+ORD10108,CUST160,PROD108,Leather Sling Bag,Fashion,2026-02-28 12:02:44,1,1199.0,15.0,1019.15,"Ahmedabad, Gujarat",Completed
+ORD10109,CUST115,PROD101,Wireless Earbuds,Electronics,2026-03-01 05:07:48,1,1499.0,15.0,1274.15,"Pune, Maharashtra",Completed
+ORD10110,CUST105,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-03-01 15:33:15,2,499.0,15.0,848.3,"Mumbai, Maharashtra",Completed
+ORD10111,CUST119,PROD103,Mechanical Keyboard,Electronics,2026-03-02 00:11:12,2,3299.0,0.0,6598.0,"Mumbai, Maharashtra",Completed
+ORD10112,CUST111,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-03-02 10:34:38,3,1299.0,0.0,3897.0,"Ahmedabad, Gujarat",Completed
+ORD10113,CUST182,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-03-02 23:53:38,2,699.0,10.0,1258.2,"Delhi, NCR",Completed
+ORD10114,CUST166,PROD105,Cotton Casual T-Shirt,Fashion,2026-03-03 03:30:24,5,599.0,5.0,2845.25,"Hyderabad, Telangana",Completed
+ORD10115,CUST147,PROD106,Slim Fit Denim Jeans,Fashion,2026-03-04 22:25:53,1,1399.0,0.0,1399.0,"Mumbai, Maharashtra",Completed
+ORD10116,CUST174,PROD104,USB-C Fast Charger,Electronics,2026-03-04 23:07:43,1,899.0,10.0,809.1,"Delhi, NCR",Completed
+ORD10117,CUST165,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-03-05 20:51:04,1,1299.0,25.0,974.25,"Bengaluru, Karnataka",Completed
+ORD10118,CUST112,PROD116,Resistance Bands Set,Sports & Fitness,2026-03-05 23:39:53,2,549.0,15.0,933.3,"Chennai, Tamil Nadu",Completed
+ORD10119,CUST177,PROD102,Smartwatch Fitness Band,Electronics,2026-03-07 23:43:25,3,2499.0,15.0,6372.45,"Ahmedabad, Gujarat",Cancelled
+ORD10120,CUST139,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-03-08 08:16:34,1,949.0,25.0,711.75,"Pune, Maharashtra",Completed
+ORD10121,CUST165,PROD108,Leather Sling Bag,Fashion,2026-03-08 21:18:03,3,1199.0,0.0,3597.0,"Delhi, NCR",Returned
+ORD10122,CUST177,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-03-09 13:37:21,1,949.0,10.0,854.1,"Pune, Maharashtra",Returned
+ORD10123,CUST121,PROD113,Data Analytics Handbook,Books & Stationery,2026-03-11 06:07:58,2,799.0,25.0,1198.5,"Bengaluru, Karnataka",Completed
+ORD10124,CUST107,PROD106,Slim Fit Denim Jeans,Fashion,2026-03-12 02:09:48,2,1399.0,0.0,2798.0,"Mumbai, Maharashtra",Completed
+ORD10125,CUST115,PROD105,Cotton Casual T-Shirt,Fashion,2026-03-13 02:45:18,1,599.0,15.0,509.15,"Mumbai, Maharashtra",Completed
+ORD10126,CUST130,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-03-13 05:02:49,2,699.0,10.0,1258.2,"Mumbai, Maharashtra",Cancelled
+ORD10127,CUST167,PROD101,Wireless Earbuds,Electronics,2026-03-13 13:52:59,1,1499.0,10.0,1349.1,"Delhi, NCR",Completed
+ORD10128,CUST172,PROD105,Cotton Casual T-Shirt,Fashion,2026-03-13 16:49:20,1,599.0,10.0,539.1,"Mumbai, Maharashtra",Completed
+ORD10129,CUST101,PROD106,Slim Fit Denim Jeans,Fashion,2026-03-14 00:32:36,1,1399.0,20.0,1119.2,"Hyderabad, Telangana",Completed
+ORD10130,CUST136,PROD105,Cotton Casual T-Shirt,Fashion,2026-03-14 02:50:58,1,599.0,15.0,509.15,"Chhatrapati Sambhajinagar, Maharashtra",Cancelled
+ORD10131,CUST129,PROD106,Slim Fit Denim Jeans,Fashion,2026-03-14 11:18:59,1,1399.0,0.0,1399.0,"Pune, Maharashtra",Cancelled
+ORD10132,CUST115,PROD106,Slim Fit Denim Jeans,Fashion,2026-03-14 12:59:55,2,1399.0,20.0,2238.4,"Hyderabad, Telangana",Completed
+ORD10133,CUST108,PROD107,Running Sneakers,Fashion,2026-03-16 14:41:05,2,2199.0,0.0,4398.0,"Mumbai, Maharashtra",Completed
+ORD10134,CUST123,PROD116,Resistance Bands Set,Sports & Fitness,2026-03-16 20:53:30,2,549.0,5.0,1043.1,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10135,CUST185,PROD104,USB-C Fast Charger,Electronics,2026-03-17 14:26:56,1,899.0,5.0,854.05,"Delhi, NCR",Completed
+ORD10136,CUST122,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-03-18 04:50:35,2,399.0,5.0,758.1,"Mumbai, Maharashtra",Cancelled
+ORD10137,CUST137,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-03-18 10:50:51,1,949.0,5.0,901.55,"Pune, Maharashtra",Completed
+ORD10138,CUST154,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-03-20 01:05:01,1,399.0,20.0,319.2,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10139,CUST125,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-03-20 06:20:15,3,399.0,15.0,1017.45,"Jaipur, Rajasthan",Completed
+ORD10140,CUST190,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-03-20 22:22:48,1,399.0,10.0,359.1,"Delhi, NCR",Cancelled
+ORD10141,CUST188,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-03-21 08:28:19,2,849.0,0.0,1698.0,"Delhi, NCR",Cancelled
+ORD10142,CUST117,PROD108,Leather Sling Bag,Fashion,2026-03-21 13:43:12,2,1199.0,20.0,1918.4,"Delhi, NCR",Completed
+ORD10143,CUST135,PROD107,Running Sneakers,Fashion,2026-03-21 19:33:38,1,2199.0,20.0,1759.2,"Pune, Maharashtra",Completed
+ORD10144,CUST120,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-03-22 09:54:49,1,699.0,15.0,594.15,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10145,CUST119,PROD107,Running Sneakers,Fashion,2026-03-22 16:55:21,1,2199.0,0.0,2199.0,"Hyderabad, Telangana",Completed
+ORD10146,CUST103,PROD103,Mechanical Keyboard,Electronics,2026-03-23 04:12:00,4,3299.0,0.0,13196.0,,Completed
+ORD10147,CUST145,PROD103,Mechanical Keyboard,Electronics,2026-03-24 21:15:08,1,3299.0,0.0,3299.0,"Mumbai, Maharashtra",Completed
+ORD10148,CUST136,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-03-25 02:52:27,1,849.0,0.0,849.0,"Mumbai, Maharashtra",Completed
+ORD10149,CUST104,PROD108,Leather Sling Bag,Fashion,2026-03-25 11:53:17,1,1199.0,5.0,1139.05,"Chhatrapati Sambhajinagar, Maharashtra",Returned
+ORD10150,CUST119,PROD105,Cotton Casual T-Shirt,Fashion,2026-03-26 11:51:16,2,599.0,20.0,958.4,"Nagpur, Maharashtra",Completed
+ORD10151,CUST179,PROD104,USB-C Fast Charger,Electronics,2026-03-26 14:38:25,1,899.0,5.0,854.05,"Pune, Maharashtra",Completed
+ORD10152,CUST116,PROD108,Leather Sling Bag,Fashion,2026-03-27 21:52:59,1,1199.0,0.0,1199.0,"Bengaluru, Karnataka",Completed
+ORD10153,CUST110,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-03-28 07:47:25,2,849.0,0.0,1698.0,"Pune, Maharashtra",Completed
+ORD10154,CUST135,PROD106,Slim Fit Denim Jeans,Fashion,2026-03-28 15:23:05,4,1399.0,0.0,5596.0,"Nagpur, Maharashtra",Returned
+ORD10155,CUST192,PROD102,Smartwatch Fitness Band,Electronics,2026-03-29 05:22:04,1,2499.0,0.0,2499.0,"Pune, Maharashtra",Completed
+ORD10156,CUST116,PROD104,USB-C Fast Charger,Electronics,2026-03-31 20:08:28,1,899.0,0.0,899.0,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10157,CUST151,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-04-04 11:20:52,1,499.0,0.0,499.0,"Hyderabad, Telangana",Completed
+ORD10158,CUST160,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-04-04 17:06:27,2,949.0,15.0,1613.3,"Delhi, NCR",Completed
+ORD10159,CUST116,PROD104,USB-C Fast Charger,Electronics,2026-04-05 04:45:16,1,899.0,25.0,674.25,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10160,CUST157,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-04-05 21:09:44,2,849.0,5.0,1613.1,"Mumbai, Maharashtra",Completed
+ORD10161,CUST125,PROD106,Slim Fit Denim Jeans,Fashion,2026-04-06 04:36:50,3,1399.0,5.0,3987.15,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10162,CUST147,PROD106,Slim Fit Denim Jeans,Fashion,2026-04-06 05:01:35,2,1399.0,15.0,2378.3,"Mumbai, Maharashtra",Returned
+ORD10163,CUST147,PROD101,Wireless Earbuds,Electronics,2026-04-07 20:02:15,1,1499.0,0.0,1499.0,"Mumbai, Maharashtra",Completed
+ORD10164,CUST138,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-04-08 19:48:29,3,399.0,0.0,1197.0,"Bengaluru, Karnataka",Completed
+ORD10165,CUST106,PROD108,Leather Sling Bag,Fashion,2026-04-10 00:39:31,2,1199.0,20.0,1918.4,"Mumbai, Maharashtra",Cancelled
+ORD10166,CUST169,PROD106,Slim Fit Denim Jeans,Fashion,2026-04-10 07:27:26,2,1399.0,0.0,2798.0,"Mumbai, Maharashtra",Completed
+ORD10167,CUST122,PROD103,Mechanical Keyboard,Electronics,2026-04-11 16:22:58,1,3299.0,10.0,2969.1,"Delhi, NCR",Completed
+ORD10168,CUST112,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-04-11 17:29:23,5,399.0,10.0,1795.5,"Nagpur, Maharashtra",Completed
+ORD10169,CUST103,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-04-11 18:15:24,1,699.0,5.0,664.05,"Delhi, NCR",Completed
+ORD10170,CUST143,PROD102,Smartwatch Fitness Band,Electronics,2026-04-13 01:48:49,1,2499.0,5.0,2374.05,"Pune, Maharashtra",Completed
+ORD10171,CUST151,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-04-13 11:07:11,1,849.0,15.0,721.65,"Pune, Maharashtra",Completed
+ORD10172,CUST102,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-04-13 20:51:00,2,949.0,0.0,1898.0,"Nagpur, Maharashtra",Returned
+ORD10173,CUST136,PROD108,Leather Sling Bag,Fashion,2026-04-15 01:07:00,1,1199.0,0.0,1199.0,"Mumbai, Maharashtra",Completed
+ORD10174,CUST115,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-04-15 08:58:58,1,1299.0,15.0,1104.15,"Pune, Maharashtra",Completed
+ORD10175,CUST148,PROD103,Mechanical Keyboard,Electronics,2026-04-15 13:17:24,1,3299.0,10.0,2969.1,"Bengaluru, Karnataka",Completed
+ORD10176,CUST112,PROD113,Data Analytics Handbook,Books & Stationery,2026-04-16 02:39:48,1,799.0,0.0,799.0,"Delhi, NCR",Completed
+ORD10177,CUST153,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-04-16 06:53:46,2,499.0,20.0,798.4,"Delhi, NCR",Completed
+ORD10178,CUST126,PROD105,Cotton Casual T-Shirt,Fashion,2026-04-16 11:36:06,2,599.0,5.0,1138.1,"Mumbai, Maharashtra",Completed
+ORD10179,CUST184,PROD106,Slim Fit Denim Jeans,Fashion,2026-04-17 08:50:08,1,1399.0,15.0,1189.15,"Pune, Maharashtra",Cancelled
+ORD10180,CUST109,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-04-17 10:55:24,2,1299.0,15.0,2208.3,"Nagpur, Maharashtra",Completed
+ORD10181,CUST123,PROD106,Slim Fit Denim Jeans,Fashion,2026-04-18 15:44:24,2,1399.0,10.0,2518.2,"Mumbai, Maharashtra",Completed
+ORD10182,CUST108,PROD104,USB-C Fast Charger,Electronics,2026-04-19 01:34:52,1,899.0,5.0,854.05,"Delhi, NCR",Completed
+ORD10183,CUST182,PROD103,Mechanical Keyboard,Electronics,2026-04-19 04:16:16,1,3299.0,25.0,2474.25,"Delhi, NCR",Completed
+ORD10184,CUST175,PROD104,USB-C Fast Charger,Electronics,2026-04-19 23:49:22,5,899.0,0.0,4495.0,"Delhi, NCR",Completed
+ORD10185,CUST117,PROD101,Wireless Earbuds,Electronics,2026-04-20 03:18:45,2,1499.0,15.0,2548.3,"Mumbai, Maharashtra",Completed
+ORD10186,CUST150,PROD104,USB-C Fast Charger,Electronics,2026-04-20 18:53:27,1,899.0,0.0,899.0,"Mumbai, Maharashtra",Completed
+ORD10187,CUST167,PROD101,Wireless Earbuds,Electronics,2026-04-20 20:32:23,2,1499.0,5.0,2848.1,"Bengaluru, Karnataka",Completed
+ORD10188,CUST140,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-04-20 21:34:01,1,499.0,5.0,474.05,"Ahmedabad, Gujarat",Completed
+ORD10189,CUST138,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-04-21 17:35:55,2,849.0,20.0,1358.4,"Jaipur, Rajasthan",Completed
+ORD10190,CUST116,PROD101,Wireless Earbuds,Electronics,2026-04-22 12:42:46,1,1499.0,25.0,1124.25,"Pune, Maharashtra",Completed
+ORD10191,CUST106,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-04-23 03:04:32,1,1299.0,0.0,1299.0,"Pune, Maharashtra",Cancelled
+ORD10192,CUST177,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-04-23 07:33:13,1,399.0,0.0,399.0,"Jaipur, Rajasthan",Completed
+ORD10193,CUST178,PROD116,Resistance Bands Set,Sports & Fitness,2026-04-24 05:51:01,4,549.0,15.0,1866.6,"Hyderabad, Telangana",Completed
+ORD10194,CUST147,PROD106,Slim Fit Denim Jeans,Fashion,2026-04-24 18:01:54,3,1399.0,5.0,3987.15,"Ahmedabad, Gujarat",Completed
+ORD10195,CUST123,PROD105,Cotton Casual T-Shirt,Fashion,2026-04-25 15:00:13,1,599.0,0.0,599.0,"Mumbai, Maharashtra",Completed
+ORD10196,CUST124,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-04-25 16:41:00,1,399.0,10.0,359.1,"Bengaluru, Karnataka",Completed
+ORD10197,CUST156,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-04-26 01:50:41,3,949.0,10.0,2562.3,"Delhi, NCR",Completed
+ORD10198,CUST177,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-04-26 02:35:45,1,849.0,25.0,636.75,"Delhi, NCR",Completed
+ORD10199,CUST176,PROD104,USB-C Fast Charger,Electronics,2026-04-26 10:00:31,1,899.0,0.0,899.0,"Chhatrapati Sambhajinagar, Maharashtra",Returned
+ORD10200,CUST162,PROD113,Data Analytics Handbook,Books & Stationery,2026-04-26 10:26:30,5,799.0,5.0,3795.25,"Pune, Maharashtra",Completed
+ORD10201,CUST148,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-04-26 23:19:43,1,949.0,10.0,854.1,"Bengaluru, Karnataka",Completed
+ORD10202,CUST106,PROD103,Mechanical Keyboard,Electronics,2026-04-27 14:59:55,2,3299.0,15.0,5608.3,"Mumbai, Maharashtra",Completed
+ORD10203,CUST111,PROD101,Wireless Earbuds,Electronics,2026-04-27 16:27:09,5,1499.0,10.0,6745.5,"Chhatrapati Sambhajinagar, Maharashtra",Cancelled
+ORD10204,CUST178,PROD106,Slim Fit Denim Jeans,Fashion,2026-04-28 09:44:38,1,1399.0,10.0,1259.1,"Nagpur, Maharashtra",Completed
+ORD10205,CUST145,PROD102,Smartwatch Fitness Band,Electronics,2026-05-01 14:44:47,1,2499.0,0.0,2499.0,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10206,CUST101,PROD108,Leather Sling Bag,Fashion,2026-05-01 16:12:42,1,1199.0,15.0,1019.15,"Chennai, Tamil Nadu",Completed
+ORD10207,CUST107,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-05-02 13:24:27,3,1299.0,5.0,3702.15,"Pune, Maharashtra",Completed
+ORD10208,CUST150,PROD105,Cotton Casual T-Shirt,Fashion,2026-05-02 18:54:26,3,599.0,0.0,1797.0,"Delhi, NCR",Completed
+ORD10209,CUST101,PROD107,Running Sneakers,Fashion,2026-05-03 03:10:01,3,2199.0,10.0,5937.3,"Nagpur, Maharashtra",Returned
+ORD10210,CUST111,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-05-03 04:31:34,1,1299.0,0.0,1299.0,"Pune, Maharashtra",Completed
+ORD10211,CUST139,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-05-03 14:13:34,3,499.0,0.0,1497.0,"Pune, Maharashtra",Returned
+ORD10212,CUST153,PROD102,Smartwatch Fitness Band,Electronics,2026-05-03 15:55:20,4,2499.0,20.0,7996.8,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10213,CUST149,PROD113,Data Analytics Handbook,Books & Stationery,2026-05-04 22:24:03,2,799.0,5.0,1518.1,"Pune, Maharashtra",Completed
+ORD10214,CUST115,PROD108,Leather Sling Bag,Fashion,2026-05-05 21:08:08,4,1199.0,15.0,4076.6,"Hyderabad, Telangana",Completed
+ORD10215,CUST155,PROD102,Smartwatch Fitness Band,Electronics,2026-05-06 01:03:06,3,2499.0,0.0,7497.0,"Jaipur, Rajasthan",Completed
+ORD10216,CUST116,PROD104,USB-C Fast Charger,Electronics,2026-05-06 11:30:58,2,899.0,15.0,1528.3,"Chhatrapati Sambhajinagar, Maharashtra",Cancelled
+ORD10217,CUST122,PROD101,Wireless Earbuds,Electronics,2026-05-06 14:20:14,2,1499.0,0.0,2998.0,"Mumbai, Maharashtra",Returned
+ORD10218,CUST159,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-05-06 15:54:23,1,849.0,5.0,806.55,"Chhatrapati Sambhajinagar, Maharashtra",Cancelled
+ORD10219,CUST149,PROD105,Cotton Casual T-Shirt,Fashion,2026-05-06 22:13:44,1,599.0,25.0,449.25,"Hyderabad, Telangana",Completed
+ORD10220,CUST171,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-05-07 01:49:07,2,699.0,15.0,1188.3,"Pune, Maharashtra",Completed
+ORD10221,CUST149,PROD101,Wireless Earbuds,Electronics,2026-05-07 06:25:26,1,1499.0,5.0,1424.05,"Bengaluru, Karnataka",Completed
+ORD10222,CUST141,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-05-07 15:23:16,3,699.0,5.0,1992.15,"Delhi, NCR",Returned
+ORD10223,CUST106,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-05-08 06:10:48,5,949.0,20.0,3796.0,"Delhi, NCR",Completed
+ORD10224,CUST125,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-05-08 07:32:57,3,849.0,10.0,2292.3,"Mumbai, Maharashtra",Completed
+ORD10225,CUST118,PROD108,Leather Sling Bag,Fashion,2026-05-09 04:10:15,1,1199.0,15.0,1019.15,"Delhi, NCR",Completed
+ORD10226,CUST116,PROD106,Slim Fit Denim Jeans,Fashion,2026-05-10 20:58:24,1,1399.0,15.0,1189.15,"Pune, Maharashtra",Completed
+ORD10227,CUST190,PROD107,Running Sneakers,Fashion,2026-05-11 09:52:59,1,2199.0,0.0,2199.0,"Pune, Maharashtra",Returned
+ORD10228,CUST127,PROD103,Mechanical Keyboard,Electronics,2026-05-11 14:15:07,2,3299.0,0.0,6598.0,"Ahmedabad, Gujarat",Completed
+ORD10229,CUST177,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-05-12 04:20:31,3,399.0,10.0,1077.3,"Hyderabad, Telangana",Completed
+ORD10230,CUST147,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-05-12 08:06:32,4,849.0,0.0,3396.0,"Pune, Maharashtra",Completed
+ORD10231,CUST164,PROD101,Wireless Earbuds,Electronics,2026-05-12 22:19:20,1,1499.0,0.0,1499.0,"Mumbai, Maharashtra",Completed
+ORD10232,CUST136,PROD105,Cotton Casual T-Shirt,Fashion,2026-05-12 22:21:15,4,599.0,20.0,1916.8,"Mumbai, Maharashtra",Completed
+ORD10233,CUST142,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-05-12 23:40:57,4,399.0,10.0,1436.4,"Mumbai, Maharashtra",Completed
+ORD10234,CUST135,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-05-13 00:29:47,1,499.0,15.0,424.15,"Mumbai, Maharashtra",Cancelled
+ORD10235,CUST113,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-05-13 10:56:16,3,499.0,10.0,1347.3,"Pune, Maharashtra",Returned
+ORD10236,CUST156,PROD102,Smartwatch Fitness Band,Electronics,2026-05-13 22:38:21,1,2499.0,10.0,2249.1,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10237,CUST119,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-05-14 23:14:41,1,399.0,0.0,399.0,"Hyderabad, Telangana",Completed
+ORD10238,CUST102,PROD105,Cotton Casual T-Shirt,Fashion,2026-05-15 08:25:49,2,599.0,5.0,1138.1,"Delhi, NCR",Returned
+ORD10239,CUST148,PROD108,Leather Sling Bag,Fashion,2026-05-16 09:04:37,1,1199.0,0.0,1199.0,"Delhi, NCR",Completed
+ORD10240,CUST112,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-05-16 13:28:25,2,949.0,5.0,1803.1,"Pune, Maharashtra",Completed
+ORD10241,CUST184,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-05-17 16:13:46,2,699.0,15.0,1188.3,"Nagpur, Maharashtra",Completed
+ORD10242,CUST186,PROD102,Smartwatch Fitness Band,Electronics,2026-05-18 04:00:11,2,2499.0,5.0,4748.1,"Chennai, Tamil Nadu",Completed
+ORD10243,CUST180,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-05-18 19:34:34,1,499.0,5.0,474.05,"Chennai, Tamil Nadu",Completed
+ORD10244,CUST125,PROD103,Mechanical Keyboard,Electronics,2026-05-19 15:36:11,2,3299.0,5.0,6268.1,"Chennai, Tamil Nadu",Returned
+ORD10245,CUST101,PROD103,Mechanical Keyboard,Electronics,2026-05-19 16:05:14,2,3299.0,0.0,6598.0,"Jaipur, Rajasthan",Completed
+ORD10246,CUST182,PROD101,Wireless Earbuds,Electronics,2026-05-20 00:59:58,2,1499.0,5.0,2848.1,"Bengaluru, Karnataka",Completed
+ORD10247,CUST130,PROD108,Leather Sling Bag,Fashion,2026-05-20 15:46:14,1,1199.0,0.0,1199.0,"Mumbai, Maharashtra",Completed
+ORD10248,CUST189,PROD116,Resistance Bands Set,Sports & Fitness,2026-05-22 10:23:57,1,549.0,0.0,549.0,"Delhi, NCR",Completed
+ORD10249,CUST188,PROD106,Slim Fit Denim Jeans,Fashion,2026-05-23 07:44:43,2,1399.0,0.0,2798.0,"Hyderabad, Telangana",Completed
+ORD10250,CUST171,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-05-24 08:27:10,1,499.0,5.0,474.05,"Hyderabad, Telangana",Completed
+ORD10251,CUST120,PROD116,Resistance Bands Set,Sports & Fitness,2026-05-25 14:42:39,2,549.0,15.0,933.3,"Bengaluru, Karnataka",Completed
+ORD10252,CUST126,PROD113,Data Analytics Handbook,Books & Stationery,2026-05-26 01:23:53,3,799.0,0.0,2397.0,"Pune, Maharashtra",Completed
+ORD10253,CUST171,PROD108,Leather Sling Bag,Fashion,2026-05-26 13:08:21,2,1199.0,5.0,2278.1,"Chhatrapati Sambhajinagar, Maharashtra",Returned
+ORD10254,CUST121,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-05-28 10:15:03,2,949.0,10.0,1708.2,"Jaipur, Rajasthan",Cancelled
+ORD10255,CUST111,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-05-29 01:04:24,5,699.0,0.0,3495.0,"Bengaluru, Karnataka",Completed
+ORD10256,CUST140,PROD105,Cotton Casual T-Shirt,Fashion,2026-05-29 09:01:42,3,599.0,20.0,1437.6,"Bengaluru, Karnataka",Completed
+ORD10257,CUST183,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-05-29 11:35:27,4,399.0,10.0,1436.4,"Mumbai, Maharashtra",Completed
+ORD10258,CUST153,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-05-29 13:30:49,3,499.0,5.0,1422.15,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10259,CUST141,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-05-29 14:43:36,1,399.0,10.0,359.1,"Ahmedabad, Gujarat",Completed
+ORD10260,CUST107,PROD103,Mechanical Keyboard,Electronics,2026-05-30 06:03:39,1,3299.0,0.0,3299.0,"Delhi, NCR",Completed
+ORD10261,CUST145,PROD105,Cotton Casual T-Shirt,Fashion,2026-05-31 23:45:28,2,599.0,10.0,1078.2,"Hyderabad, Telangana",Completed
+ORD10262,CUST193,PROD105,Cotton Casual T-Shirt,Fashion,2026-06-02 01:36:13,1,599.0,5.0,569.05,"Chhatrapati Sambhajinagar, Maharashtra",Cancelled
+ORD10263,CUST109,PROD105,Cotton Casual T-Shirt,Fashion,2026-06-02 06:11:03,2,599.0,20.0,958.4,"Delhi, NCR",Cancelled
+ORD10264,CUST137,PROD103,Mechanical Keyboard,Electronics,2026-06-02 10:18:53,1,3299.0,0.0,3299.0,"Mumbai, Maharashtra",Returned
+ORD10265,CUST175,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-06-02 11:00:08,2,949.0,10.0,1708.2,"Delhi, NCR",Completed
+ORD10266,CUST158,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-06-03 15:21:36,3,399.0,10.0,1077.3,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10267,CUST153,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-06-04 01:54:52,2,1299.0,0.0,2598.0,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10268,CUST154,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-06-04 04:07:46,2,399.0,5.0,758.1,"Delhi, NCR",Completed
+ORD10269,CUST124,PROD104,USB-C Fast Charger,Electronics,2026-06-04 08:05:47,3,899.0,15.0,2292.45,"Jaipur, Rajasthan",Completed
+ORD10270,CUST120,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-06-05 17:38:36,1,699.0,15.0,594.15,"Pune, Maharashtra",Completed
+ORD10271,CUST166,PROD113,Data Analytics Handbook,Books & Stationery,2026-06-06 11:07:31,4,799.0,5.0,3036.2,"Chennai, Tamil Nadu",Completed
+ORD10272,CUST166,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-06-06 13:25:27,1,1299.0,15.0,1104.15,"Mumbai, Maharashtra",Cancelled
+ORD10273,CUST173,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-06-06 23:36:13,5,699.0,25.0,2621.25,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10274,CUST180,PROD102,Smartwatch Fitness Band,Electronics,2026-06-07 04:16:04,2,2499.0,20.0,3998.4,"Pune, Maharashtra",Completed
+ORD10275,CUST136,PROD108,Leather Sling Bag,Fashion,2026-06-07 09:15:32,1,1199.0,0.0,1199.0,"Mumbai, Maharashtra",Completed
+ORD10276,CUST136,PROD108,Leather Sling Bag,Fashion,2026-06-07 11:57:13,1,1199.0,15.0,1019.15,"Bengaluru, Karnataka",Completed
+ORD10277,CUST164,PROD107,Running Sneakers,Fashion,2026-06-07 11:59:33,2,2199.0,5.0,4178.1,"Pune, Maharashtra",Completed
+ORD10278,CUST149,PROD108,Leather Sling Bag,Fashion,2026-06-07 16:17:19,1,1199.0,25.0,899.25,"Bengaluru, Karnataka",Completed
+ORD10279,CUST154,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-06-07 23:11:32,1,399.0,5.0,379.05,"Jaipur, Rajasthan",Completed
+ORD10280,CUST164,PROD116,Resistance Bands Set,Sports & Fitness,2026-06-08 13:51:37,2,549.0,0.0,1098.0,"Pune, Maharashtra",Completed
+ORD10281,CUST176,PROD103,Mechanical Keyboard,Electronics,2026-06-09 18:27:16,2,3299.0,15.0,5608.3,"Hyderabad, Telangana",Completed
+ORD10282,CUST123,PROD113,Data Analytics Handbook,Books & Stationery,2026-06-09 23:27:47,2,799.0,5.0,1518.1,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10283,CUST126,PROD106,Slim Fit Denim Jeans,Fashion,2026-06-10 04:07:57,4,1399.0,25.0,4197.0,"Delhi, NCR",Completed
+ORD10284,CUST106,PROD101,Wireless Earbuds,Electronics,2026-06-10 08:12:27,2,1499.0,25.0,2248.5,"Mumbai, Maharashtra",Returned
+ORD10285,CUST142,PROD107,Running Sneakers,Fashion,2026-06-10 20:44:08,2,2199.0,10.0,3958.2,"Pune, Maharashtra",Completed
+ORD10286,CUST103,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-06-10 23:52:58,1,849.0,0.0,849.0,"Pune, Maharashtra",Completed
+ORD10287,CUST133,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-06-11 01:04:21,2,849.0,10.0,1528.2,"Pune, Maharashtra",Completed
+ORD10288,CUST139,PROD101,Wireless Earbuds,Electronics,2026-06-11 22:40:58,1,1499.0,0.0,1499.0,"Pune, Maharashtra",Returned
+ORD10289,CUST119,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-06-13 02:38:38,5,699.0,0.0,3495.0,"Delhi, NCR",Cancelled
+ORD10290,CUST143,PROD101,Wireless Earbuds,Electronics,2026-06-13 05:09:49,3,1499.0,15.0,3822.45,"Ahmedabad, Gujarat",Completed
+ORD10291,CUST102,PROD101,Wireless Earbuds,Electronics,2026-06-13 21:57:14,2,1499.0,0.0,2998.0,"Chennai, Tamil Nadu",Completed
+ORD10292,CUST103,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-06-14 00:21:13,1,849.0,5.0,806.55,"Delhi, NCR",Cancelled
+ORD10293,CUST167,PROD107,Running Sneakers,Fashion,2026-06-14 00:43:05,3,2199.0,25.0,4947.75,"Pune, Maharashtra",Completed
+ORD10294,CUST124,PROD102,Smartwatch Fitness Band,Electronics,2026-06-14 04:36:38,3,2499.0,5.0,7122.15,"Mumbai, Maharashtra",Completed
+ORD10295,CUST108,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-06-14 06:19:49,1,399.0,0.0,399.0,"Mumbai, Maharashtra",Completed
+ORD10296,CUST137,PROD105,Cotton Casual T-Shirt,Fashion,2026-06-14 13:36:24,1,599.0,20.0,479.2,"Mumbai, Maharashtra",Cancelled
+ORD10297,CUST161,PROD108,Leather Sling Bag,Fashion,2026-06-15 00:42:28,3,1199.0,0.0,3597.0,"Bengaluru, Karnataka",Cancelled
+ORD10298,CUST114,PROD108,Leather Sling Bag,Fashion,2026-06-16 00:34:39,1,1199.0,15.0,1019.15,"Bengaluru, Karnataka",Completed
+ORD10299,CUST146,PROD103,Mechanical Keyboard,Electronics,2026-06-16 02:54:06,4,3299.0,25.0,9897.0,"Mumbai, Maharashtra",Completed
+ORD10300,CUST106,PROD107,Running Sneakers,Fashion,2026-06-16 06:59:28,1,2199.0,20.0,1759.2,"Mumbai, Maharashtra",Completed
+ORD10301,CUST104,PROD103,Mechanical Keyboard,Electronics,2026-06-16 16:22:08,1,3299.0,10.0,2969.1,"Chennai, Tamil Nadu",Completed
+ORD10302,CUST138,PROD106,Slim Fit Denim Jeans,Fashion,2026-06-16 17:35:41,3,1399.0,5.0,3987.15,"Hyderabad, Telangana",Returned
+ORD10303,CUST139,PROD106,Slim Fit Denim Jeans,Fashion,2026-06-18 00:31:02,1,1399.0,0.0,1399.0,"Mumbai, Maharashtra",Completed
+ORD10304,CUST147,PROD103,Mechanical Keyboard,Electronics,2026-06-18 07:46:03,2,3299.0,15.0,5608.3,"Jaipur, Rajasthan",Completed
+ORD10305,CUST156,PROD107,Running Sneakers,Fashion,2026-06-18 11:56:56,1,2199.0,20.0,1759.2,"Nagpur, Maharashtra",Completed
+ORD10306,CUST191,PROD103,Mechanical Keyboard,Electronics,2026-06-18 22:56:14,1,3299.0,10.0,2969.1,"Mumbai, Maharashtra",Completed
+ORD10307,CUST137,PROD108,Leather Sling Bag,Fashion,2026-06-21 12:21:21,2,1199.0,0.0,2398.0,"Mumbai, Maharashtra",Completed
+ORD10308,CUST122,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-06-21 15:38:10,2,1299.0,0.0,2598.0,"Bengaluru, Karnataka",Completed
+ORD10309,CUST164,PROD116,Resistance Bands Set,Sports & Fitness,2026-06-21 18:29:03,20,823.5,0.0,16470.0,"Jaipur, Rajasthan",Completed
+ORD10310,CUST118,PROD104,USB-C Fast Charger,Electronics,2026-06-23 00:02:50,3,899.0,15.0,2292.45,"Ahmedabad, Gujarat",Completed
+ORD10311,CUST130,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-06-23 00:53:15,2,849.0,5.0,1613.1,"Pune, Maharashtra",Completed
+ORD10312,CUST105,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-06-23 08:42:52,1,849.0,20.0,679.2,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10313,CUST102,PROD113,Data Analytics Handbook,Books & Stationery,2026-06-23 21:08:35,1,799.0,15.0,679.15,"Bengaluru, Karnataka",Completed
+ORD10314,CUST188,PROD101,Wireless Earbuds,Electronics,2026-06-23 23:48:44,4,1499.0,0.0,5996.0,"Bengaluru, Karnataka",Returned
+ORD10315,CUST169,PROD104,USB-C Fast Charger,Electronics,2026-06-24 03:13:10,3,899.0,10.0,2427.3,"Pune, Maharashtra",Cancelled
+ORD10316,CUST153,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-06-24 03:19:00,2,399.0,5.0,758.1,"Chennai, Tamil Nadu",Returned
+ORD10317,CUST128,PROD107,Running Sneakers,Fashion,2026-06-25 05:27:33,1,2199.0,10.0,1979.1,"Delhi, NCR",Completed
+ORD10318,CUST111,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-06-25 12:22:43,1,949.0,15.0,806.65,"Chennai, Tamil Nadu",Returned
+ORD10319,CUST110,PROD104,USB-C Fast Charger,Electronics,2026-06-25 22:02:01,3,899.0,15.0,2292.45,"Chennai, Tamil Nadu",Completed
+ORD10320,CUST117,PROD113,Data Analytics Handbook,Books & Stationery,2026-06-25 23:26:57,3,799.0,15.0,2037.45,"Hyderabad, Telangana",Completed
+ORD10321,CUST140,PROD106,Slim Fit Denim Jeans,Fashion,2026-06-27 20:40:44,2,1399.0,0.0,2798.0,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10322,CUST155,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-06-28 10:39:15,3,699.0,0.0,2097.0,"Delhi, NCR",Completed
+ORD10323,CUST150,PROD101,Wireless Earbuds,Electronics,2026-06-28 14:58:22,3,1499.0,15.0,3822.45,"Pune, Maharashtra",Completed
+ORD10324,CUST119,PROD113,Data Analytics Handbook,Books & Stationery,2026-06-29 16:22:17,1,799.0,0.0,799.0,"Delhi, NCR",Completed
+ORD10325,CUST187,PROD105,Cotton Casual T-Shirt,Fashion,2026-06-30 01:03:20,1,599.0,5.0,569.05,"Pune, Maharashtra",Completed
+ORD10326,CUST158,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-06-30 18:44:21,1,949.0,0.0,949.0,"Delhi, NCR",Completed
+ORD10327,CUST140,PROD107,Running Sneakers,Fashion,2026-07-01 18:02:09,1,2199.0,10.0,1979.1,"Mumbai, Maharashtra",Completed
+ORD10328,CUST145,PROD101,Wireless Earbuds,Electronics,2026-07-02 04:54:02,3,1499.0,0.0,4497.0,"Pune, Maharashtra",Completed
+ORD10329,CUST129,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-07-02 10:15:03,2,399.0,10.0,718.2,"Pune, Maharashtra",Completed
+ORD10330,CUST116,PROD104,USB-C Fast Charger,Electronics,2026-07-03 04:18:34,2,899.0,25.0,1348.5,"Pune, Maharashtra",Cancelled
+ORD10331,CUST124,PROD106,Slim Fit Denim Jeans,Fashion,2026-07-03 11:25:54,1,1399.0,0.0,1399.0,"Delhi, NCR",Cancelled
+ORD10332,CUST160,PROD102,Smartwatch Fitness Band,Electronics,2026-07-03 16:14:17,1,2499.0,0.0,2499.0,"Hyderabad, Telangana",Completed
+ORD10333,CUST101,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-07-04 04:52:52,1,1299.0,5.0,1234.05,"Bengaluru, Karnataka",Completed
+ORD10334,CUST108,PROD105,Cotton Casual T-Shirt,Fashion,2026-07-04 11:23:04,1,599.0,20.0,479.2,"Pune, Maharashtra",Completed
+ORD10335,CUST103,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-07-05 08:20:49,2,949.0,0.0,1898.0,"Pune, Maharashtra",Cancelled
+ORD10336,CUST103,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-07-05 15:42:17,1,1299.0,5.0,1234.05,"Pune, Maharashtra",Completed
+ORD10337,CUST172,PROD101,Wireless Earbuds,Electronics,2026-07-10 15:09:35,2,1499.0,0.0,2998.0,"Pune, Maharashtra",Completed
+ORD10338,CUST154,PROD106,Slim Fit Denim Jeans,Fashion,2026-07-11 23:07:07,1,1399.0,15.0,1189.15,"Ahmedabad, Gujarat",Completed
+ORD10339,CUST133,PROD106,Slim Fit Denim Jeans,Fashion,2026-07-12 16:55:37,1,1399.0,5.0,1329.05,"Mumbai, Maharashtra",Completed
+ORD10340,CUST107,PROD113,Data Analytics Handbook,Books & Stationery,2026-07-13 22:32:36,1,799.0,15.0,679.15,"Mumbai, Maharashtra",Completed
+ORD10341,CUST135,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-07-14 10:24:34,2,849.0,20.0,1358.4,"Pune, Maharashtra",Cancelled
+ORD10342,CUST133,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-07-15 06:42:46,2,849.0,0.0,1698.0,"Mumbai, Maharashtra",Completed
+ORD10343,CUST111,PROD104,USB-C Fast Charger,Electronics,2026-07-15 13:21:49,1,899.0,15.0,764.15,"Bengaluru, Karnataka",Completed
+ORD10344,CUST130,PROD113,Data Analytics Handbook,Books & Stationery,2026-07-16 01:34:31,1,799.0,0.0,799.0,"Delhi, NCR",Cancelled
+ORD10345,CUST127,PROD108,Leather Sling Bag,Fashion,2026-07-18 07:08:52,2,1199.0,20.0,1918.4,"Mumbai, Maharashtra",Cancelled
+ORD10346,CUST145,PROD104,USB-C Fast Charger,Electronics,2026-07-18 12:07:51,1,899.0,10.0,809.1,"Pune, Maharashtra",Completed
+ORD10347,CUST147,PROD108,Leather Sling Bag,Fashion,2026-07-18 21:23:01,1,1199.0,20.0,959.2,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10348,CUST103,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-07-19 07:37:04,3,849.0,0.0,2547.0,"Mumbai, Maharashtra",Completed
+ORD10349,CUST126,PROD113,Data Analytics Handbook,Books & Stationery,2026-07-19 11:30:04,2,799.0,0.0,1598.0,"Mumbai, Maharashtra",Returned
+ORD10350,CUST146,PROD108,Leather Sling Bag,Fashion,2026-07-19 12:10:29,1,1199.0,5.0,1139.05,"Nagpur, Maharashtra",Completed
+ORD10351,CUST136,PROD105,Cotton Casual T-Shirt,Fashion,2026-07-19 15:07:57,4,599.0,5.0,2276.2,"Delhi, NCR",Returned
+ORD10352,CUST172,PROD113,Data Analytics Handbook,Books & Stationery,2026-07-19 15:43:27,3,799.0,0.0,2397.0,"Bengaluru, Karnataka",Completed
+ORD10353,CUST150,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-07-19 21:14:47,1,849.0,5.0,806.55,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10354,CUST111,PROD104,USB-C Fast Charger,Electronics,2026-07-20 08:54:55,2,899.0,0.0,1798.0,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10355,CUST105,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-07-20 23:35:40,2,499.0,5.0,948.1,"Bengaluru, Karnataka",Completed
+ORD10356,CUST148,PROD113,Data Analytics Handbook,Books & Stationery,2026-07-21 10:25:13,1,799.0,15.0,679.15,"Delhi, NCR",Completed
+ORD10357,CUST102,PROD102,Smartwatch Fitness Band,Electronics,2026-07-22 02:49:27,1,2499.0,5.0,2374.05,"Delhi, NCR",Completed
+ORD10358,CUST143,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-07-22 17:27:58,1,949.0,0.0,949.0,"Pune, Maharashtra",Completed
+ORD10359,CUST184,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-07-22 19:26:12,2,849.0,5.0,1613.1,"Bengaluru, Karnataka",Returned
+ORD10360,CUST142,PROD103,Mechanical Keyboard,Electronics,2026-07-23 13:51:22,1,3299.0,0.0,3299.0,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10361,CUST127,PROD103,Mechanical Keyboard,Electronics,2026-07-23 14:29:08,3,3299.0,25.0,7422.75,"Ahmedabad, Gujarat",Completed
+ORD10362,CUST148,PROD104,USB-C Fast Charger,Electronics,2026-07-24 12:12:57,2,899.0,0.0,1798.0,"Delhi, NCR",Completed
+ORD10363,CUST132,PROD104,USB-C Fast Charger,Electronics,2026-07-24 15:40:47,1,899.0,15.0,764.15,"Bengaluru, Karnataka",Completed
+ORD10364,CUST139,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-07-24 18:27:36,2,1299.0,25.0,1948.5,"Pune, Maharashtra",Completed
+ORD10365,CUST184,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-07-25 01:19:51,1,949.0,15.0,806.65,"Delhi, NCR",Completed
+ORD10366,CUST126,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-07-26 09:29:29,2,949.0,10.0,1708.2,"Pune, Maharashtra",Returned
+ORD10367,CUST188,PROD105,Cotton Casual T-Shirt,Fashion,2026-07-26 13:05:20,2,599.0,15.0,1018.3,"Mumbai, Maharashtra",Completed
+ORD10368,CUST179,PROD104,USB-C Fast Charger,Electronics,2026-07-26 15:15:59,1,899.0,25.0,674.25,"Pune, Maharashtra",Completed
+ORD10369,CUST113,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-07-27 15:22:02,2,949.0,10.0,1708.2,"Delhi, NCR",Completed
+ORD10370,CUST105,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-07-27 17:49:29,1,399.0,10.0,359.1,"Mumbai, Maharashtra",Completed
+ORD10371,CUST107,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-07-27 23:39:26,20,1948.5,10.0,35073.0,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10372,CUST102,PROD108,Leather Sling Bag,Fashion,2026-07-28 01:26:21,1,1199.0,10.0,1079.1,"Ahmedabad, Gujarat",Cancelled
+ORD10373,CUST106,PROD106,Slim Fit Denim Jeans,Fashion,2026-07-28 07:42:25,1,1399.0,10.0,1259.1,"Mumbai, Maharashtra",Cancelled
+ORD10374,CUST152,PROD106,Slim Fit Denim Jeans,Fashion,2026-07-29 20:08:06,5,1399.0,5.0,6645.25,"Bengaluru, Karnataka",Completed
+ORD10375,CUST105,PROD108,Leather Sling Bag,Fashion,2026-07-31 21:39:13,1,1199.0,0.0,1199.0,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10376,CUST121,PROD107,Running Sneakers,Fashion,2026-08-01 12:08:46,1,2199.0,0.0,2199.0,"Pune, Maharashtra",Completed
+ORD10377,CUST170,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-08-01 16:12:19,2,849.0,0.0,1698.0,"Hyderabad, Telangana",Completed
+ORD10378,CUST102,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-08-02 09:40:09,1,1299.0,0.0,1299.0,"Pune, Maharashtra",Completed
+ORD10379,CUST166,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-08-02 17:56:49,5,399.0,0.0,1995.0,"Bengaluru, Karnataka",Completed
+ORD10380,CUST119,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-08-02 21:50:59,2,949.0,10.0,1708.2,"Bengaluru, Karnataka",Completed
+ORD10381,CUST108,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-08-03 09:37:20,12,748.5,0.0,8982.0,"Delhi, NCR",Completed
+ORD10382,CUST153,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-08-03 10:33:46,1,1299.0,15.0,1104.15,"Delhi, NCR",Completed
+ORD10383,CUST147,PROD113,Data Analytics Handbook,Books & Stationery,2026-08-03 20:01:48,1,799.0,0.0,799.0,"Mumbai, Maharashtra",Completed
+ORD10384,CUST175,PROD108,Leather Sling Bag,Fashion,2026-08-05 12:55:13,1,1199.0,0.0,1199.0,"Pune, Maharashtra",Completed
+ORD10385,CUST157,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-08-05 22:38:14,3,399.0,15.0,1017.45,"Hyderabad, Telangana",Completed
+ORD10386,CUST165,PROD102,Smartwatch Fitness Band,Electronics,2026-08-06 11:47:05,20,3748.5,10.0,67473.0,"Bengaluru, Karnataka",Cancelled
+ORD10387,CUST119,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-08-06 18:22:56,1,699.0,0.0,699.0,"Chennai, Tamil Nadu",Completed
+ORD10388,CUST112,PROD101,Wireless Earbuds,Electronics,2026-08-06 23:16:36,5,1499.0,20.0,5996.0,"Chennai, Tamil Nadu",Completed
+ORD10389,CUST159,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-08-07 03:50:15,2,849.0,20.0,1358.4,"Chennai, Tamil Nadu",Completed
+ORD10390,CUST165,PROD108,Leather Sling Bag,Fashion,2026-08-08 00:45:40,1,1199.0,5.0,1139.05,"Bengaluru, Karnataka",Cancelled
+ORD10391,CUST193,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-08-08 03:58:21,1,499.0,5.0,474.05,"Mumbai, Maharashtra",Completed
+ORD10392,CUST128,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-08-09 00:09:51,5,949.0,25.0,3558.75,"Hyderabad, Telangana",Completed
+ORD10393,CUST125,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-08-09 12:12:05,1,499.0,10.0,449.1,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10394,CUST162,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-08-10 14:54:11,3,499.0,10.0,1347.3,"Pune, Maharashtra",Completed
+ORD10395,CUST123,PROD104,USB-C Fast Charger,Electronics,2026-08-11 00:52:31,3,899.0,15.0,2292.45,"Chennai, Tamil Nadu",Returned
+ORD10396,CUST183,PROD116,Resistance Bands Set,Sports & Fitness,2026-08-11 01:07:33,1,549.0,0.0,549.0,"Ahmedabad, Gujarat",Completed
+ORD10397,CUST172,PROD104,USB-C Fast Charger,Electronics,2026-08-11 02:23:02,2,899.0,5.0,1708.1,"Bengaluru, Karnataka",Cancelled
+ORD10398,CUST130,PROD105,Cotton Casual T-Shirt,Fashion,2026-08-12 23:58:36,1,599.0,0.0,599.0,"Pune, Maharashtra",Returned
+ORD10399,CUST159,PROD108,Leather Sling Bag,Fashion,2026-08-13 12:31:26,1,1199.0,15.0,1019.15,"Chhatrapati Sambhajinagar, Maharashtra",Returned
+ORD10400,CUST159,PROD105,Cotton Casual T-Shirt,Fashion,2026-08-13 18:30:51,3,599.0,10.0,1617.3,"Chennai, Tamil Nadu",Completed
+ORD10401,CUST107,PROD108,Leather Sling Bag,Fashion,2026-08-14 15:30:00,3,1199.0,10.0,3237.3,"Ahmedabad, Gujarat",Completed
+ORD10402,CUST178,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-08-14 19:43:35,2,849.0,0.0,1698.0,"Mumbai, Maharashtra",Completed
+ORD10403,CUST136,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-08-15 04:08:00,2,1299.0,0.0,2598.0,"Pune, Maharashtra",Completed
+ORD10404,CUST168,PROD101,Wireless Earbuds,Electronics,2026-08-15 13:19:38,1,1499.0,5.0,1424.05,"Ahmedabad, Gujarat",Completed
+ORD10405,CUST122,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-08-18 18:53:05,1,499.0,15.0,424.15,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10406,CUST177,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-08-19 04:15:44,1,849.0,10.0,764.1,"Bengaluru, Karnataka",Completed
+ORD10407,CUST127,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-08-20 05:53:20,1,1299.0,0.0,1299.0,"Nagpur, Maharashtra",Completed
+ORD10408,CUST101,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-08-20 06:55:42,1,699.0,20.0,559.2,"Pune, Maharashtra",Cancelled
+ORD10409,CUST179,PROD106,Slim Fit Denim Jeans,Fashion,2026-08-20 10:05:45,1,1399.0,0.0,1399.0,"Delhi, NCR",Completed
+ORD10410,CUST106,PROD103,Mechanical Keyboard,Electronics,2026-08-20 15:16:49,1,3299.0,25.0,2474.25,"Pune, Maharashtra",Cancelled
+ORD10411,CUST121,PROD113,Data Analytics Handbook,Books & Stationery,2026-08-20 18:51:37,1,799.0,0.0,799.0,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10412,CUST186,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-08-21 11:39:48,2,399.0,10.0,718.2,"Chennai, Tamil Nadu",Cancelled
+ORD10413,CUST186,PROD108,Leather Sling Bag,Fashion,2026-08-21 15:54:26,3,1199.0,0.0,3597.0,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10414,CUST142,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-08-21 17:57:53,1,699.0,20.0,559.2,"Nagpur, Maharashtra",Completed
+ORD10415,CUST147,PROD106,Slim Fit Denim Jeans,Fashion,2026-08-22 03:32:16,4,1399.0,5.0,5316.2,"Bengaluru, Karnataka",Returned
+ORD10416,CUST131,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-08-22 14:15:29,4,949.0,0.0,3796.0,"Mumbai, Maharashtra",Completed
+ORD10417,CUST120,PROD107,Running Sneakers,Fashion,2026-08-23 08:20:44,1,2199.0,5.0,2089.05,"Mumbai, Maharashtra",Cancelled
+ORD10418,CUST122,PROD101,Wireless Earbuds,Electronics,2026-08-23 08:53:45,3,1499.0,0.0,4497.0,"Mumbai, Maharashtra",Completed
+ORD10419,CUST151,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-08-23 18:53:27,2,399.0,0.0,798.0,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10420,CUST159,PROD105,Cotton Casual T-Shirt,Fashion,2026-08-24 00:08:08,2,599.0,20.0,958.4,"Pune, Maharashtra",Completed
+ORD10421,CUST164,PROD105,Cotton Casual T-Shirt,Fashion,2026-08-24 21:48:47,1,599.0,5.0,569.05,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10422,CUST163,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-08-26 00:23:50,2,1299.0,15.0,2208.3,"Bengaluru, Karnataka",Completed
+ORD10423,CUST106,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-08-26 18:39:49,1,399.0,10.0,359.1,"Hyderabad, Telangana",Completed
+ORD10424,CUST135,PROD104,USB-C Fast Charger,Electronics,2026-08-26 20:16:53,2,899.0,10.0,1618.2,"Delhi, NCR",Completed
+ORD10425,CUST104,PROD106,Slim Fit Denim Jeans,Fashion,2026-08-27 01:38:58,2,1399.0,0.0,2798.0,"Delhi, NCR",Completed
+ORD10426,CUST140,PROD107,Running Sneakers,Fashion,2026-08-27 16:27:42,2,2199.0,0.0,4398.0,"Pune, Maharashtra",Returned
+ORD10427,CUST131,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-08-27 21:08:20,2,699.0,15.0,1188.3,"Mumbai, Maharashtra",Returned
+ORD10428,CUST176,PROD101,Wireless Earbuds,Electronics,2026-08-28 10:26:41,2,1499.0,25.0,2248.5,"Delhi, NCR",Completed
+ORD10429,CUST124,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-08-29 03:07:33,1,849.0,0.0,849.0,"Bengaluru, Karnataka",Completed
+ORD10430,CUST108,PROD106,Slim Fit Denim Jeans,Fashion,2026-08-29 04:47:04,1,1399.0,0.0,1399.0,"Pune, Maharashtra",Completed
+ORD10431,CUST109,PROD107,Running Sneakers,Fashion,2026-08-29 08:42:48,3,2199.0,5.0,6267.15,"Chennai, Tamil Nadu",Completed
+ORD10432,CUST160,PROD103,Mechanical Keyboard,Electronics,2026-08-30 10:59:33,1,3299.0,25.0,2474.25,"Hyderabad, Telangana",Cancelled
+ORD10433,CUST146,PROD108,Leather Sling Bag,Fashion,2026-08-31 01:41:36,1,1199.0,0.0,1199.0,"Bengaluru, Karnataka",Returned
+ORD10434,CUST107,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-08-31 17:18:36,1,849.0,5.0,806.55,"Pune, Maharashtra",Completed
+ORD10435,CUST106,PROD105,Cotton Casual T-Shirt,Fashion,2026-09-02 17:40:51,1,599.0,20.0,479.2,"Hyderabad, Telangana",Cancelled
+ORD10436,CUST154,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-09-03 03:34:33,5,849.0,0.0,4245.0,"Bengaluru, Karnataka",Completed
+ORD10437,CUST105,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-09-03 05:19:13,2,699.0,0.0,1398.0,"Hyderabad, Telangana",Returned
+ORD10438,CUST167,PROD105,Cotton Casual T-Shirt,Fashion,2026-09-03 18:04:12,4,599.0,10.0,2156.4,"Hyderabad, Telangana",Completed
+ORD10439,CUST154,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-09-04 00:06:04,2,699.0,20.0,1118.4,"Chennai, Tamil Nadu",Completed
+ORD10440,CUST106,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-09-04 01:53:50,2,1299.0,0.0,2598.0,"Bengaluru, Karnataka",Completed
+ORD10441,CUST106,PROD104,USB-C Fast Charger,Electronics,2026-09-06 01:14:54,15,1348.5,5.0,19216.12,"Pune, Maharashtra",Completed
+ORD10442,CUST193,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-09-07 16:36:04,2,699.0,5.0,1328.1,"Delhi, NCR",Completed
+ORD10443,CUST126,PROD105,Cotton Casual T-Shirt,Fashion,2026-09-08 15:53:24,1,599.0,5.0,569.05,"Delhi, NCR",Returned
+ORD10444,CUST125,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-09-09 03:51:43,4,1299.0,10.0,4676.4,"Hyderabad, Telangana",Completed
+ORD10445,CUST166,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-09-09 04:52:50,3,699.0,5.0,1992.15,"Pune, Maharashtra",Completed
+ORD10446,CUST185,PROD103,Mechanical Keyboard,Electronics,2026-09-09 05:24:32,1,3299.0,5.0,3134.05,"Pune, Maharashtra",Completed
+ORD10447,CUST193,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-09-09 08:50:32,5,849.0,5.0,4032.75,"Ahmedabad, Gujarat",Completed
+ORD10448,CUST159,PROD104,USB-C Fast Charger,Electronics,2026-09-10 05:53:59,3,899.0,10.0,2427.3,"Hyderabad, Telangana",Completed
+ORD10449,CUST126,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-09-10 23:13:41,2,699.0,10.0,1258.2,"Ahmedabad, Gujarat",Completed
+ORD10450,CUST106,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-09-11 04:06:58,1,1299.0,20.0,1039.2,"Hyderabad, Telangana",Completed
+ORD10451,CUST162,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-09-11 14:35:40,2,949.0,0.0,1898.0,"Bengaluru, Karnataka",Completed
+ORD10452,CUST140,PROD106,Slim Fit Denim Jeans,Fashion,2026-09-11 19:22:26,2,1399.0,15.0,2378.3,"Delhi, NCR",Completed
+ORD10453,CUST129,PROD102,Smartwatch Fitness Band,Electronics,2026-09-12 00:02:39,1,2499.0,15.0,2124.15,"Ahmedabad, Gujarat",Completed
+ORD10454,CUST179,PROD107,Running Sneakers,Fashion,2026-09-12 07:31:06,1,2199.0,0.0,2199.0,"Bengaluru, Karnataka",Cancelled
+ORD10455,CUST107,PROD102,Smartwatch Fitness Band,Electronics,2026-09-12 17:52:12,3,2499.0,5.0,7122.15,"Delhi, NCR",Completed
+ORD10456,CUST135,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-09-13 20:03:53,1,949.0,5.0,901.55,"Pune, Maharashtra",Completed
+ORD10457,CUST101,PROD102,Smartwatch Fitness Band,Electronics,2026-09-14 02:25:45,2,2499.0,0.0,4998.0,"Bengaluru, Karnataka",Completed
+ORD10458,CUST133,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-09-14 16:18:48,4,949.0,5.0,3606.2,"Delhi, NCR",Completed
+ORD10459,CUST104,PROD101,Wireless Earbuds,Electronics,2026-09-15 10:39:25,4,1499.0,0.0,5996.0,"Mumbai, Maharashtra",Completed
+ORD10460,CUST108,PROD116,Resistance Bands Set,Sports & Fitness,2026-09-17 20:20:23,1,549.0,0.0,549.0,"Mumbai, Maharashtra",Completed
+ORD10461,CUST108,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-09-18 04:02:36,3,949.0,15.0,2419.95,"Mumbai, Maharashtra",Completed
+ORD10462,CUST149,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-09-18 06:34:11,1,949.0,0.0,949.0,"Mumbai, Maharashtra",Completed
+ORD10463,CUST158,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-09-18 09:44:51,1,499.0,15.0,424.15,"Mumbai, Maharashtra",Completed
+ORD10464,CUST143,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-09-18 17:08:56,12,1423.5,10.0,15373.8,"Chhatrapati Sambhajinagar, Maharashtra",Cancelled
+ORD10465,CUST188,PROD103,Mechanical Keyboard,Electronics,2026-09-19 12:02:45,1,3299.0,20.0,2639.2,"Ahmedabad, Gujarat",Returned
+ORD10466,CUST126,PROD106,Slim Fit Denim Jeans,Fashion,2026-09-20 16:10:13,1,1399.0,10.0,1259.1,"Bengaluru, Karnataka",Completed
+ORD10467,CUST119,PROD108,Leather Sling Bag,Fashion,2026-09-21 02:53:49,2,1199.0,0.0,2398.0,"Pune, Maharashtra",Completed
+ORD10468,CUST173,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-09-21 03:00:13,1,699.0,10.0,629.1,"Pune, Maharashtra",Cancelled
+ORD10469,CUST115,PROD107,Running Sneakers,Fashion,2026-09-21 03:52:57,1,2199.0,0.0,2199.0,"Delhi, NCR",Returned
+ORD10470,CUST188,PROD104,USB-C Fast Charger,Electronics,2026-09-21 15:22:54,2,899.0,5.0,1708.1,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10471,CUST101,PROD106,Slim Fit Denim Jeans,Fashion,2026-09-22 12:02:10,3,1399.0,20.0,3357.6,"Chennai, Tamil Nadu",Completed
+ORD10472,CUST189,PROD105,Cotton Casual T-Shirt,Fashion,2026-09-22 21:41:43,2,599.0,0.0,1198.0,"Delhi, NCR",Completed
+ORD10473,CUST103,PROD108,Leather Sling Bag,Fashion,2026-09-23 15:21:21,1,1199.0,5.0,1139.05,"Hyderabad, Telangana",Completed
+ORD10474,CUST176,PROD101,Wireless Earbuds,Electronics,2026-09-24 10:45:56,1,1499.0,15.0,1274.15,"Mumbai, Maharashtra",Completed
+ORD10475,CUST138,PROD101,Wireless Earbuds,Electronics,2026-09-24 17:53:15,1,1499.0,20.0,1199.2,"Delhi, NCR",Completed
+ORD10476,CUST194,PROD113,Data Analytics Handbook,Books & Stationery,2026-09-24 19:50:10,1,799.0,10.0,719.1,"Mumbai, Maharashtra",Completed
+ORD10477,CUST105,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-09-26 02:22:14,3,849.0,0.0,2547.0,"Jaipur, Rajasthan",Completed
+ORD10478,CUST140,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-09-26 22:20:27,1,949.0,10.0,854.1,"Delhi, NCR",Cancelled
+ORD10479,CUST189,PROD106,Slim Fit Denim Jeans,Fashion,2026-09-27 00:37:41,1,1399.0,0.0,1399.0,"Mumbai, Maharashtra",Completed
+ORD10480,CUST137,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-09-27 16:05:25,2,1299.0,15.0,2208.3,"Mumbai, Maharashtra",Completed
+ORD10481,CUST147,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-09-29 00:24:52,2,499.0,25.0,748.5,"Pune, Maharashtra",Completed
+ORD10482,CUST153,PROD102,Smartwatch Fitness Band,Electronics,2026-09-29 00:39:10,2,2499.0,15.0,4248.3,"Delhi, NCR",Completed
+ORD10483,CUST132,PROD105,Cotton Casual T-Shirt,Fashion,2026-09-29 00:54:29,1,599.0,20.0,479.2,"Mumbai, Maharashtra",Returned
+ORD10484,CUST147,PROD101,Wireless Earbuds,Electronics,2026-09-29 02:31:44,1,1499.0,0.0,1499.0,"Bengaluru, Karnataka",Completed
+ORD10485,CUST143,PROD107,Running Sneakers,Fashion,2026-09-29 16:07:51,1,2199.0,15.0,1869.15,"Mumbai, Maharashtra",Completed
+ORD10486,CUST178,PROD101,Wireless Earbuds,Electronics,2026-09-29 23:03:45,1,1499.0,15.0,1274.15,"Delhi, NCR",Completed
+ORD10487,CUST103,PROD104,USB-C Fast Charger,Electronics,2026-09-30 02:24:35,2,899.0,0.0,1798.0,"Chennai, Tamil Nadu",Completed
+ORD10488,CUST119,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-09-30 20:12:24,3,699.0,20.0,1677.6,"Hyderabad, Telangana",Returned
+ORD10489,CUST186,PROD101,Wireless Earbuds,Electronics,2026-10-01 02:36:49,2,1499.0,0.0,2998.0,"Hyderabad, Telangana",Completed
+ORD10490,CUST176,PROD104,USB-C Fast Charger,Electronics,2026-10-01 17:19:08,3,899.0,10.0,2427.3,"Pune, Maharashtra",Completed
+ORD10491,CUST132,PROD106,Slim Fit Denim Jeans,Fashion,2026-10-01 18:58:22,1,1399.0,15.0,1189.15,"Pune, Maharashtra",Completed
+ORD10492,CUST146,PROD106,Slim Fit Denim Jeans,Fashion,2026-10-01 20:21:09,2,1399.0,10.0,2518.2,"Delhi, NCR",Completed
+ORD10493,CUST119,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-10-01 22:49:58,1,499.0,0.0,499.0,"Chhatrapati Sambhajinagar, Maharashtra",Cancelled
+ORD10494,CUST112,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-10-04 04:36:49,2,849.0,10.0,1528.2,"Chhatrapati Sambhajinagar, Maharashtra",Cancelled
+ORD10495,CUST132,PROD113,Data Analytics Handbook,Books & Stationery,2026-10-04 06:40:16,2,799.0,10.0,1438.2,"Pune, Maharashtra",Completed
+ORD10496,CUST124,PROD108,Leather Sling Bag,Fashion,2026-10-06 04:24:15,1,1199.0,20.0,959.2,"Mumbai, Maharashtra",Completed
+ORD10497,CUST143,PROD101,Wireless Earbuds,Electronics,2026-10-06 07:42:43,1,1499.0,5.0,1424.05,"Pune, Maharashtra",Cancelled
+ORD10498,CUST105,PROD107,Running Sneakers,Fashion,2026-10-07 02:55:24,5,2199.0,5.0,10445.25,"Ahmedabad, Gujarat",Returned
+ORD10499,CUST190,PROD101,Wireless Earbuds,Electronics,2026-10-07 13:21:45,1,1499.0,15.0,1274.15,"Mumbai, Maharashtra",Completed
+ORD10500,CUST193,PROD116,Resistance Bands Set,Sports & Fitness,2026-10-07 18:00:02,1,549.0,5.0,521.55,"Bengaluru, Karnataka",Completed
+ORD10501,CUST153,PROD113,Data Analytics Handbook,Books & Stationery,2026-10-07 19:24:10,1,799.0,10.0,719.1,"Pune, Maharashtra",Completed
+ORD10502,CUST138,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-10-08 08:16:01,3,399.0,10.0,1077.3,"Delhi, NCR",Cancelled
+ORD10503,CUST121,PROD107,Running Sneakers,Fashion,2026-10-08 11:11:19,2,2199.0,20.0,3518.4,"Mumbai, Maharashtra",Completed
+ORD10504,CUST166,PROD103,Mechanical Keyboard,Electronics,2026-10-08 22:03:09,2,3299.0,10.0,5938.2,"Ahmedabad, Gujarat",Completed
+ORD10505,CUST152,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-10-08 22:14:03,1,949.0,10.0,854.1,"Ahmedabad, Gujarat",Completed
+ORD10506,CUST111,PROD108,Leather Sling Bag,Fashion,2026-10-09 19:29:11,2,1199.0,0.0,2398.0,"Mumbai, Maharashtra",Completed
+ORD10507,CUST179,PROD103,Mechanical Keyboard,Electronics,2026-10-09 22:23:11,1,3299.0,0.0,3299.0,"Ahmedabad, Gujarat",Completed
+ORD10508,CUST167,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-10-10 07:45:41,3,399.0,0.0,1197.0,"Nagpur, Maharashtra",Completed
+ORD10509,CUST186,PROD116,Resistance Bands Set,Sports & Fitness,2026-10-10 10:47:22,2,549.0,0.0,1098.0,"Chennai, Tamil Nadu",Completed
+ORD10510,CUST156,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-10-10 11:20:16,1,399.0,10.0,359.1,"Chennai, Tamil Nadu",Completed
+ORD10511,CUST145,PROD113,Data Analytics Handbook,Books & Stationery,2026-10-10 21:24:12,1,799.0,15.0,679.15,"Mumbai, Maharashtra",Completed
+ORD10512,CUST129,PROD101,Wireless Earbuds,Electronics,2026-10-11 05:06:45,1,1499.0,10.0,1349.1,"Bengaluru, Karnataka",Completed
+ORD10513,CUST183,PROD113,Data Analytics Handbook,Books & Stationery,2026-10-12 03:28:00,1,799.0,15.0,679.15,"Pune, Maharashtra",Completed
+ORD10514,CUST173,PROD113,Data Analytics Handbook,Books & Stationery,2026-10-12 08:24:26,1,799.0,25.0,599.25,"Pune, Maharashtra",Cancelled
+ORD10515,CUST103,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-10-12 21:30:22,2,399.0,15.0,678.3,"Nagpur, Maharashtra",Completed
+ORD10516,CUST102,PROD116,Resistance Bands Set,Sports & Fitness,2026-10-13 23:58:30,2,549.0,10.0,988.2,"Mumbai, Maharashtra",Completed
+ORD10517,CUST126,PROD108,Leather Sling Bag,Fashion,2026-10-14 00:29:42,1,1199.0,10.0,1079.1,"Hyderabad, Telangana",Completed
+ORD10518,CUST166,PROD103,Mechanical Keyboard,Electronics,2026-10-14 03:40:12,1,3299.0,5.0,3134.05,"Chennai, Tamil Nadu",Completed
+ORD10519,CUST193,PROD102,Smartwatch Fitness Band,Electronics,2026-10-14 03:52:44,1,2499.0,0.0,2499.0,"Chennai, Tamil Nadu",Completed
+ORD10520,CUST110,PROD101,Wireless Earbuds,Electronics,2026-10-14 13:07:28,3,1499.0,5.0,4272.15,"Nagpur, Maharashtra",Completed
+ORD10521,CUST143,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-10-14 13:57:43,1,399.0,20.0,319.2,"Mumbai, Maharashtra",Completed
+ORD10522,CUST126,PROD103,Mechanical Keyboard,Electronics,2026-10-14 18:08:29,2,3299.0,15.0,5608.3,"Pune, Maharashtra",Completed
+ORD10523,CUST189,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-10-14 20:34:26,3,849.0,0.0,2547.0,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10524,CUST170,PROD102,Smartwatch Fitness Band,Electronics,2026-10-15 01:30:14,2,2499.0,5.0,4748.1,"Pune, Maharashtra",Completed
+ORD10525,CUST169,PROD102,Smartwatch Fitness Band,Electronics,2026-10-15 07:53:49,3,2499.0,15.0,6372.45,"Pune, Maharashtra",Completed
+ORD10526,CUST133,PROD106,Slim Fit Denim Jeans,Fashion,2026-10-15 22:15:40,1,1399.0,0.0,1399.0,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10527,CUST129,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-10-16 01:31:11,5,499.0,5.0,2370.25,"Hyderabad, Telangana",Completed
+ORD10528,CUST118,PROD101,Wireless Earbuds,Electronics,2026-10-16 07:40:05,1,1499.0,20.0,1199.2,"Bengaluru, Karnataka",Completed
+ORD10529,CUST104,PROD102,Smartwatch Fitness Band,Electronics,2026-10-16 12:24:25,1,2499.0,5.0,2374.05,"Mumbai, Maharashtra",Cancelled
+ORD10530,CUST173,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-10-16 12:47:32,2,399.0,0.0,798.0,"Delhi, NCR",Cancelled
+ORD10531,CUST166,PROD106,Slim Fit Denim Jeans,Fashion,2026-10-17 02:12:44,4,1399.0,10.0,5036.4,"Mumbai, Maharashtra",Completed
+ORD10532,CUST195,PROD103,Mechanical Keyboard,Electronics,2026-10-17 03:20:18,3,3299.0,20.0,7917.6,"Pune, Maharashtra",Completed
+ORD10533,CUST195,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-10-17 13:33:56,1,849.0,10.0,764.1,"Hyderabad, Telangana",Completed
+ORD10534,CUST140,PROD104,USB-C Fast Charger,Electronics,2026-10-18 13:01:33,1,899.0,0.0,899.0,"Delhi, NCR",Completed
+ORD10535,CUST161,PROD101,Wireless Earbuds,Electronics,2026-10-19 09:15:05,4,1499.0,5.0,5696.2,"Hyderabad, Telangana",Completed
+ORD10536,CUST185,PROD108,Leather Sling Bag,Fashion,2026-10-19 17:38:47,1,1199.0,5.0,1139.05,"Pune, Maharashtra",Cancelled
+ORD10537,CUST171,PROD113,Data Analytics Handbook,Books & Stationery,2026-10-20 04:04:58,3,799.0,10.0,2157.3,"Chennai, Tamil Nadu",Completed
+ORD10538,CUST116,PROD107,Running Sneakers,Fashion,2026-10-20 04:44:10,3,2199.0,15.0,5607.45,"Delhi, NCR",Cancelled
+ORD10539,CUST131,PROD107,Running Sneakers,Fashion,2026-10-20 11:52:02,2,2199.0,0.0,4398.0,"Bengaluru, Karnataka",Completed
+ORD10540,CUST109,PROD103,Mechanical Keyboard,Electronics,2026-10-20 14:56:19,1,3299.0,20.0,2639.2,"Delhi, NCR",Completed
+ORD10541,CUST186,PROD116,Resistance Bands Set,Sports & Fitness,2026-10-20 19:44:12,2,549.0,0.0,1098.0,"Ahmedabad, Gujarat",Completed
+ORD10542,CUST145,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-10-21 06:51:35,1,1299.0,5.0,1234.05,"Bengaluru, Karnataka",Completed
+ORD10543,CUST115,PROD110,Non-Stick Frying Pan,Home & Kitchen,2026-10-21 12:44:56,4,1299.0,0.0,5196.0,"Bengaluru, Karnataka",Completed
+ORD10544,CUST151,PROD103,Mechanical Keyboard,Electronics,2026-10-21 18:51:20,2,3299.0,5.0,6268.1,"Nagpur, Maharashtra",Completed
+ORD10545,CUST146,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-10-21 23:20:39,4,399.0,10.0,1436.4,"Hyderabad, Telangana",Completed
+ORD10546,CUST124,PROD102,Smartwatch Fitness Band,Electronics,2026-10-23 08:20:14,1,2499.0,10.0,2249.1,"Chhatrapati Sambhajinagar, Maharashtra",Returned
+ORD10547,CUST108,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-10-23 09:25:28,5,499.0,0.0,2495.0,"Delhi, NCR",Completed
+ORD10548,CUST151,PROD101,Wireless Earbuds,Electronics,2026-10-23 19:28:20,1,1499.0,10.0,1349.1,"Chhatrapati Sambhajinagar, Maharashtra",Returned
+ORD10549,CUST137,PROD107,Running Sneakers,Fashion,2026-10-24 22:05:21,1,2199.0,0.0,2199.0,"Mumbai, Maharashtra",Returned
+ORD10550,CUST161,PROD107,Running Sneakers,Fashion,2026-10-25 06:19:56,1,2199.0,15.0,1869.15,"Bengaluru, Karnataka",Cancelled
+ORD10551,CUST137,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-10-26 01:08:45,3,499.0,20.0,1197.6,"Jaipur, Rajasthan",Completed
+ORD10552,CUST171,PROD116,Resistance Bands Set,Sports & Fitness,2026-10-26 01:59:07,2,549.0,5.0,1043.1,"Jaipur, Rajasthan",Completed
+ORD10553,CUST140,PROD102,Smartwatch Fitness Band,Electronics,2026-10-27 01:43:32,3,2499.0,10.0,6747.3,"Mumbai, Maharashtra",Cancelled
+ORD10554,CUST141,PROD107,Running Sneakers,Fashion,2026-10-27 10:17:26,1,2199.0,5.0,2089.05,"Bengaluru, Karnataka",Completed
+ORD10555,CUST174,PROD113,Data Analytics Handbook,Books & Stationery,2026-10-27 19:21:26,1,799.0,0.0,799.0,"Mumbai, Maharashtra",Completed
+ORD10556,CUST128,PROD108,Leather Sling Bag,Fashion,2026-10-28 11:49:34,2,1199.0,5.0,2278.1,"Nagpur, Maharashtra",Completed
+ORD10557,CUST109,PROD101,Wireless Earbuds,Electronics,2026-10-28 13:54:19,1,1499.0,15.0,1274.15,"Nagpur, Maharashtra",Completed
+ORD10558,CUST102,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-10-28 23:29:26,2,699.0,10.0,1258.2,"Delhi, NCR",Completed
+ORD10559,CUST159,PROD107,Running Sneakers,Fashion,2026-10-29 16:12:27,5,2199.0,0.0,10995.0,"Chennai, Tamil Nadu",Completed
+ORD10560,CUST146,PROD103,Mechanical Keyboard,Electronics,2026-10-30 06:13:41,5,3299.0,15.0,14020.75,"Delhi, NCR",Completed
+ORD10561,CUST154,PROD108,Leather Sling Bag,Fashion,2026-10-30 07:11:08,4,1199.0,10.0,4316.4,"Bengaluru, Karnataka",Cancelled
+ORD10562,CUST114,PROD107,Running Sneakers,Fashion,2026-11-01 08:34:28,3,2199.0,15.0,5607.45,"Pune, Maharashtra",Completed
+ORD10563,CUST109,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-11-01 12:06:57,1,949.0,10.0,854.1,"Chhatrapati Sambhajinagar, Maharashtra",Returned
+ORD10564,CUST101,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-11-01 14:43:38,1,849.0,10.0,764.1,"Delhi, NCR",Completed
+ORD10565,CUST124,PROD113,Data Analytics Handbook,Books & Stationery,2026-11-02 09:35:26,2,799.0,0.0,1598.0,"Delhi, NCR",Cancelled
+ORD10566,CUST143,PROD108,Leather Sling Bag,Fashion,2026-11-02 14:40:33,3,1199.0,0.0,3597.0,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10567,CUST127,PROD106,Slim Fit Denim Jeans,Fashion,2026-11-02 19:19:36,1,1399.0,25.0,1049.25,"Jaipur, Rajasthan",Completed
+ORD10568,CUST130,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-11-02 21:37:06,1,699.0,0.0,699.0,"Pune, Maharashtra",Completed
+ORD10569,CUST178,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-11-04 06:13:08,1,849.0,25.0,636.75,"Bengaluru, Karnataka",Cancelled
+ORD10570,CUST124,PROD105,Cotton Casual T-Shirt,Fashion,2026-11-04 12:19:56,2,599.0,10.0,1078.2,"Delhi, NCR",Completed
+ORD10571,CUST137,PROD103,Mechanical Keyboard,Electronics,2026-11-04 15:41:16,4,3299.0,0.0,13196.0,"Delhi, NCR",Cancelled
+ORD10572,CUST163,PROD103,Mechanical Keyboard,Electronics,2026-11-05 17:37:39,3,3299.0,0.0,9897.0,"Delhi, NCR",Returned
+ORD10573,CUST127,PROD101,Wireless Earbuds,Electronics,2026-11-06 17:44:31,1,1499.0,0.0,1499.0,"Mumbai, Maharashtra",Completed
+ORD10574,CUST146,PROD112,Stainless Steel Bottle,Home & Kitchen,2026-11-07 06:12:58,5,499.0,20.0,1996.0,"Pune, Maharashtra",Completed
+ORD10575,CUST172,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-11-08 03:31:36,2,849.0,5.0,1613.1,"Delhi, NCR",Completed
+ORD10576,CUST186,PROD108,Leather Sling Bag,Fashion,2026-11-09 11:32:44,1,1199.0,5.0,1139.05,"Bengaluru, Karnataka",Completed
+ORD10577,CUST110,PROD102,Smartwatch Fitness Band,Electronics,2026-11-09 19:03:59,1,2499.0,5.0,2374.05,"Pune, Maharashtra",Cancelled
+ORD10578,CUST182,PROD103,Mechanical Keyboard,Electronics,2026-11-11 13:34:35,1,3299.0,0.0,3299.0,"Delhi, NCR",Completed
+ORD10579,CUST135,PROD116,Resistance Bands Set,Sports & Fitness,2026-11-12 06:06:02,1,549.0,5.0,521.55,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10580,CUST117,PROD108,Leather Sling Bag,Fashion,2026-11-12 19:59:57,5,1199.0,0.0,5995.0,"Delhi, NCR",Returned
+ORD10581,CUST132,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-11-14 03:36:12,2,399.0,15.0,678.3,"Chennai, Tamil Nadu",Completed
+ORD10582,CUST191,PROD116,Resistance Bands Set,Sports & Fitness,2026-11-14 05:58:29,4,549.0,5.0,2086.2,"Pune, Maharashtra",Cancelled
+ORD10583,CUST135,PROD108,Leather Sling Bag,Fashion,2026-11-14 18:38:30,1,1199.0,5.0,1139.05,"Pune, Maharashtra",Completed
+ORD10584,CUST122,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-11-15 07:53:33,1,399.0,5.0,379.05,"Hyderabad, Telangana",Completed
+ORD10585,CUST147,PROD111,LED Study Desk Lamp,Home & Kitchen,2026-11-15 20:54:58,2,949.0,5.0,1803.1,"Delhi, NCR",Completed
+ORD10586,CUST116,PROD116,Resistance Bands Set,Sports & Fitness,2026-11-17 10:03:13,1,549.0,25.0,411.75,"Delhi, NCR",Completed
+ORD10587,CUST105,PROD104,USB-C Fast Charger,Electronics,2026-11-18 15:51:38,2,899.0,10.0,1618.2,"Chennai, Tamil Nadu",Completed
+ORD10588,CUST109,PROD104,USB-C Fast Charger,Electronics,2026-11-18 21:38:47,4,899.0,0.0,3596.0,"Chennai, Tamil Nadu",Completed
+ORD10589,CUST108,PROD105,Cotton Casual T-Shirt,Fashion,2026-11-18 23:21:00,2,599.0,10.0,1078.2,"Nagpur, Maharashtra",Completed
+ORD10590,CUST110,PROD106,Slim Fit Denim Jeans,Fashion,2026-11-19 14:39:16,2,1399.0,0.0,2798.0,"Bengaluru, Karnataka",Completed
+ORD10591,CUST109,PROD105,Cotton Casual T-Shirt,Fashion,2026-11-19 20:42:17,1,599.0,0.0,599.0,"Bengaluru, Karnataka",Completed
+ORD10592,CUST148,PROD114,Hardcover Notebook Pack,Books & Stationery,2026-11-19 22:24:55,1,399.0,25.0,299.25,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10593,CUST112,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-11-20 09:04:10,1,849.0,15.0,721.65,"Pune, Maharashtra",Completed
+ORD10594,CUST123,PROD107,Running Sneakers,Fashion,2026-11-21 10:50:05,2,2199.0,25.0,3298.5,"Bengaluru, Karnataka",Completed
+ORD10595,CUST177,PROD116,Resistance Bands Set,Sports & Fitness,2026-11-22 14:45:20,1,549.0,5.0,521.55,"Mumbai, Maharashtra",Completed
+ORD10596,CUST133,PROD102,Smartwatch Fitness Band,Electronics,2026-11-22 14:47:17,1,2499.0,10.0,2249.1,"Jaipur, Rajasthan",Completed
+ORD10597,CUST150,PROD107,Running Sneakers,Fashion,2026-11-23 06:13:44,2,2199.0,0.0,4398.0,"Bengaluru, Karnataka",Completed
+ORD10598,CUST102,PROD109,Ceramic Coffee Mug Set,Home & Kitchen,2026-01-07 16:32:28,2,699.0,10.0,1258.2,"Chhatrapati Sambhajinagar, Maharashtra",Completed
+ORD10599,CUST163,PROD106,Slim Fit Denim Jeans,Fashion,2026-01-18 20:42:22,3,1399.0,25.0,3147.75,"Nagpur, Maharashtra",Cancelled
+ORD10600,CUST103,PROD115,Yoga Mat Anti-Slip,Sports & Fitness,2026-01-28 09:56:07,1,849.0,15.0,721.65,"Bengaluru, Karnataka",Completed
